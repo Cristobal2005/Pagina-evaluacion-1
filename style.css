@@ -10,45 +10,78 @@ body *{
 h1{
     grid-column: 1/3;
     grid-row: 1/2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 #sect1{
     grid-column: 1/3;
     grid-row: 2/3;
+    display: flex;
+    justify-content: space-evenly;
 }
 #div1{
     grid-column: 1/2;
     grid-row: 2/3;
+    display: flex;
+    align-items: center;
+    font-size: 50px;
+
 }
 #div2{
     grid-column: 2/3;
     grid-row: 2/3;
 }
-#sec2{
+img{
+    height: 300px;
+}
+#sect2{
     grid-column: 1/3;
     grid-row: 3/4;
+    display: flex;
+    align-items: center;
+    font-size: 30px;
 }
-#sec3{
+
+h2{
     grid-column: 1/3;
     grid-row: 4/5;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    font-size: 40px;
 }
-#h2{
-    grid-column: 1/3;
-    grid-row: 4/5;
-}
-#sect4{
+#sect3{
     grid-column: 1/3;
     grid-row: 5/6;
+    display: flex;
+    justify-content: space-around;
 }
 #div3{
     grid-column: 1/2;
     grid-row: 5/6;
+    display: flex;
+    align-items: center;
+    font-size: 50px;
 }
 #div4{
     grid-column: 2/3;
     grid-row: 5/6;
+    display: flex;
+    align-items: center;
+    font-size: 50px;
 }
 footer{
     grid-column: 1/3;
     grid-row: 6/7;
+    display: flex;
+    justify-content: center;
+    font-size: 30px;
+}
+h3{
+    grid-column: 1/3;
+    grid-row: 7/8;
+    display: flex;
+    font-size: 20px;
 }
 
