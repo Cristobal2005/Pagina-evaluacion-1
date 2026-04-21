@@ -4,21 +4,20 @@ body{
     grid-template-columns: 50% 50%;
     grid-template-rows: 10% 20% 20% 10% 20% 20%;
 }
-body *{
-    border: 1px solid black; 
-}
 h1{
     grid-column: 1/3;
     grid-row: 1/2;
     display: flex;
     justify-content: center;
     align-items: center;
+    background-color: #2C1810;
 }
 #sect1{
     grid-column: 1/3;
     grid-row: 2/3;
     display: flex;
     justify-content: space-evenly;
+    background-color: #FDF6EC;
 }
 #div1{
     grid-column: 1/2;
@@ -41,6 +40,7 @@ img{
     display: flex;
     align-items: center;
     font-size: 30px;
+    background-color: #C0392B;
 }
 
 h2{
@@ -50,12 +50,14 @@ h2{
     align-items: center;
     justify-content: space-around;
     font-size: 40px;
+    background-color: #E8A87C;
 }
 #sect3{
     grid-column: 1/3;
     grid-row: 5/6;
     display: flex;
     justify-content: space-around;
+    background-color: #F5F0E8 ;
 }
 #div3{
     grid-column: 1/2;
@@ -77,6 +79,7 @@ footer{
     display: flex;
     justify-content: center;
     font-size: 30px;
+    background-color: #C0392B;
 }
 h3{
     grid-column: 1/3;
